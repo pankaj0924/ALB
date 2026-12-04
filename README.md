@@ -166,11 +166,3 @@ Successfully configured and tested a basic AWS Application Load Balancer with tw
 
 Through this project, I gained practical experience in configuring traffic distribution, monitoring backend health, and understanding how load balancing supports application availability in AWS.
 
-## 7. Screenshots
-
-1. Two EC2 instances running.
-2. Apache web server configuration.
-3. Target Group with registered instances.
-4. Target Health showing Healthy.
-5. Application Load Balancer configuration.
-6. ALB DNS showing the application response.
